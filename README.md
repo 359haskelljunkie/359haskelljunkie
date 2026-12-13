@@ -8,4 +8,4 @@
 
 Теория на категориите и Haskell - безплатна книга на Евгени Екимов.
 
-[Чети онлайн](https://359haskelljunkie.github.io/na-grupi-i-monadi/) · [Intus](https://359haskelljunkie.github.io/haskell-ciphers/)
+[Чети онлайн](https://359haskelljunkie.github.io/na-grupi-i-monadi/) · 
